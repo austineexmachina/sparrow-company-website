@@ -9,19 +9,19 @@ import { WhatIsSparrowStory } from "@/components/WhatIsSparrowStory";
 // Keep the two family/movie-night campaign visuals on the public homepage.
 const retainedImages = [
   {
-    file: "Sparrow Love Edit Movie Night.png",
-    alt: "Sparrow Love Edit family movie-night illustration.",
+    file: "11 Studios Movie Night.png",
+    alt: "11 Studios family movie-night illustration.",
     caption: "Stories bring people together.",
   },
   {
-    file: "Sparrow Love Edit Campus Celebration(2).png",
-    alt: "Original Sparrow Love Edit campus celebration artwork.",
+    file: "11 Studios Campus Celebration(2).png",
+    alt: "Original 11 Studios campus celebration artwork.",
     caption: "A world of stories, made for everyone.",
   },
 ];
 
 const comingSoon = [
-  ["Your Vision. Your Story. Your Studio.", "Discover Sparrow's vision for AI-powered creative software and a new generation of digital storytelling."],
+  ["Your Vision. Your Story. Your Studio.", "Discover 11 Studios’ vision for AI-powered creative software and a new generation of digital storytelling."],
   ["From Imagination to the Big Screen.", "Explore our long-term vision for connected film production and cinematic creativity."],
   ["Big Dreams. Magical Stories.", "Discover our ambition for animation, original characters and family entertainment."],
 ];
@@ -31,7 +31,7 @@ function FormulaCar() {
     <div className="race-car-stage" aria-hidden="true">
       <div className="race-car-grid" aria-hidden="true" />
       <div className="race-car-data race-car-data-top" aria-hidden="true">
-        <span>SPARROW / MOTION LAB</span><span>01 — 04</span><span>DOWNFORCE // 100</span>
+        <span>11 STUDIOS / MOTION LAB</span><span>01 — 04</span><span>DOWNFORCE // 100</span>
       </div>
       <div className="race-car-data race-car-data-bottom" aria-hidden="true">
         <span>ENGINEERED FOR IMAGINATION</span><span>4K / 8K PIPELINE</span><span>RENDER // READY</span>
@@ -73,12 +73,12 @@ export default function Home() {
       <section id="movie-studio" className="section movie-studio-section">
         <div className="wrap">
           <ScrollReveal>
-            <p className="eyebrow">Sparrow Movie Studio / 001</p>
+            <p className="eyebrow">11 Studios Film Studio / 001</p>
             <h2>From a first idea to an entire universe.</h2>
             <p className="studio-intro">A connected creative workspace designed around the complete filmmaking journey — from story development and visual planning to production, sound, finishing and delivery.</p>
           </ScrollReveal>
           <div className="studio-console">
-            <div className="console-topline"><span>SPARROW // CREATIVE SYSTEMS</span><span>STUDIO PREVIEW — ROADMAP</span></div>
+            <div className="console-topline"><span>11 STUDIOS // CREATIVE SYSTEMS</span><span>STUDIO PREVIEW — ROADMAP</span></div>
             <div className="studio-tool-grid">
               {[
                 ["01", "Story & screenplay", "Develop concepts, scripts, dialogue and scene-by-scene story structure."],
@@ -102,7 +102,7 @@ export default function Home() {
         <div className="wrap factory-layout">
           <div>
             <ScrollReveal>
-              <p className="eyebrow">Sparrow Animation & Film Factory / 002</p>
+              <p className="eyebrow">11 Studios Animation & Film Factory / 002</p>
               <h2>A production floor for worlds yet to be imagined.</h2>
               <p className="studio-intro">A long-term vision for a coordinated production engine: reusable assets, consistent characters, scene pipelines, parallel rendering and review checkpoints — bringing complex productions into one organised workflow.</p>
             </ScrollReveal>
@@ -129,7 +129,7 @@ export default function Home() {
       <section className="section scifi-section">
         <div className="wrap scifi-content">
           <ScrollReveal>
-            <p className="eyebrow">Sparrow Ultra HD / 003</p>
+            <p className="eyebrow">11 Studios Ultra HD / 003</p>
             <h2>Science fiction. At cinematic scale.</h2>
             <p>Our ambition is to enable the creation of immersive science-fiction films and original cinematic worlds, with high-resolution visual pipelines, detailed environments, believable characters, visual effects and carefully directed storytelling.</p>
             <div className="resolution-line"><span>4K UHD</span><i /> <span>8K-READY VISION</span><i /> <span>CINEMATIC VFX</span></div>
