@@ -49,8 +49,8 @@ export function WaitlistForm() {
             <path d="m5 12.5 4.3 4.3L19 7.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </span>
-        <h2>Thanks for Joining the Sparrow Waitlist!</h2>
-        <p>You&apos;re on the list! Thank you for joining Sparrow Love Edit. We&apos;re excited to have you with us.</p>
+        <h2>Thanks for Joining the 11 Studios Waitlist!</h2>
+        <p>You&apos;re on the list! Thank you for joining 11 Studios. We&apos;re excited to have you with us.</p>
         <Link className="btn" href="/">Back to Home</Link>
       </section>
     );
