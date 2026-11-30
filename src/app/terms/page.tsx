@@ -1,15 +1,15 @@
 ﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service Draft | Sparrow Love Edit",
-  description: "Draft terms information for the Sparrow Love Edit company website, pending founder and legal review.",
+  title: "Terms of Service Draft | 11 Studios",
+  description: "Draft terms information for the 11 Studios company website, pending founder and legal review.",
 };
 
 export default function TermsPage() {
   return (
     <main className="wrap section page-enter about-page">
       <header className="about-intro">
-        <p className="eyebrow">Sparrow Love Edit</p>
+        <p className="eyebrow">11 Studios</p>
         <span className="label">Draft for founder and legal review</span>
         <h1>Terms of Service</h1>
         <p><strong>This is a draft for review, not approved or finalized terms.</strong> It describes the current website at a high level and identifies provisions that require founder and legal approval before publication.</p>
@@ -17,7 +17,7 @@ export default function TermsPage() {
 
       <section className="about-block">
         <h2>Company website</h2>
-        <p>This site provides company information about Sparrow Love Edit and its vision. References to future products and experiences describe plans or areas of interest; they do not mean that a production service is currently available through this website.</p>
+        <p>This site provides company information about 11 Studios and its vision. References to future products and experiences describe plans or areas of interest; they do not mean that a production service is currently available through this website.</p>
       </section>
 
       <section className="about-block">
@@ -27,7 +27,7 @@ export default function TermsPage() {
 
       <section className="about-block">
         <h2>Items to finalize</h2>
-        <p>This draft does not set binding rules about intellectual property, acceptable use, warranties, liability, suspension, disputes, governing law, company legal identity, or effective date. Sparrow Love Edit must decide and approve those terms with qualified legal advice before this page is treated as an agreement.</p>
+        <p>This draft does not set binding rules about intellectual property, acceptable use, warranties, liability, suspension, disputes, governing law, company legal identity, or effective date. 11 Studios must decide and approve those terms with qualified legal advice before this page is treated as an agreement.</p>
       </section>
     </main>
   );
