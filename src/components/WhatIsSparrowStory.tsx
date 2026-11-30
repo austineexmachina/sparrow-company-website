@@ -10,8 +10,8 @@ const scenes = [
   {
     number: "01",
     chapter: "INTRODUCTION",
-    headline: "WHAT IS SPARROW?",
-    highlight: "SPARROW?",
+    headline: "WHAT IS 11 STUDIOS?",
+    highlight: "11 STUDIOS?",
     supporting: "A new vision for digital creativity and entertainment.",
   },
   {
@@ -40,7 +40,7 @@ const scenes = [
     chapter: "THE FUTURE",
     headline: "WHERE CREATIVITY TAKES FLIGHT.",
     highlight: "FLIGHT.",
-    supporting: "Sparrow Love Edit — building toward a new generation of creative experiences.",
+    supporting: "11 Studios — building toward a new generation of creative experiences.",
   },
 ] as const;
 
